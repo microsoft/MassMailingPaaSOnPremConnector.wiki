@@ -6,7 +6,7 @@ To provide this functionality, Microsoft Exchange acts as a bridge between devic
 
 If Conditional Routing is not required and all messaging traffic must be relayed to a public cloud email PaaS (such as Azure Communication Services Email), then the Mass-Mailing PaaS On-Prem Connector may not be necessary. Instead, the solution can be implemented directly with Microsoft Exchange (or any other Mail Transport Server) by configuring the chosen Mass-Mailing PaaS as the downstream smart host on the MTA.
 
-## Table of Content
+## Table of Contents
 1. [Home](https://github.com/microsoft/MassMailingPaaSOnPremConnector/wiki)
 2. [Value Proposition](https://github.com/microsoft/MassMailingPaaSOnPremConnector/wiki/01.-Value-Proposition)
 3. [Solution Description](https://github.com/microsoft/MassMailingPaaSOnPremConnector/wiki/02.-Solution-Description)

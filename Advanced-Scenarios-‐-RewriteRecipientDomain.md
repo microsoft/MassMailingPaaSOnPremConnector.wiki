@@ -20,6 +20,7 @@ Unlike earlier versions where mapping values and exceptions were hardcoded, this
 Header: X-MassMailingPaaSOnPremConnector-RecipientRewriteMap
 
 **Header Format**
+
 For the Cleveland Clinic example, the header value would be:
 
 gmail-com.invalid=gmail.com;hotmail-com.invalid=hotmail.com;

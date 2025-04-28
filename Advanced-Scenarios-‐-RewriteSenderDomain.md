@@ -10,7 +10,6 @@ This Mass-Mailing PaaS On-Premises Connector agent does not manage local-part du
 
 For example, if the original sender is sender@domain.com and the Transport Agent receives the instruction (via the X-MassMailingPaaSOnPremConnector-SenderRewriteMap header) to replace domain.com with domain.net, the email will be received as if it was sent from sender@domain.net.
 
-Header: X-MassMailingPaaSOnPremConnector-SenderRewriteMap
 
 **Header Format**
 
@@ -22,6 +21,7 @@ domain.com=domain.net;
 - A trailing ; is optional.
 
 **Lab Testing Example**
+
 In a lab environment, the following header value was used:
 
 toniolo.dev=toniolo.cloud;
@@ -62,7 +62,8 @@ On the recipient side (Microsoft mailbox), the email is received from NoReply@to
 As before, with Debug Logging enabled, an Event Log entry is generated, detailing the changes performed by the Transport Agent.
 ![image](https://github.com/user-attachments/assets/d9ee434f-ddf8-4f71-abb9-0fca17d9a708)
 
-Summary
+**Summary**
+
 With the Sender Domain Rewriting Transport Agent successfully installed and configured, sender domains can now be dynamically rewritten during message transport based on flexible rules.
 This approach enables greater control over outbound message addressing without requiring changes to client applications or source configurations.
 

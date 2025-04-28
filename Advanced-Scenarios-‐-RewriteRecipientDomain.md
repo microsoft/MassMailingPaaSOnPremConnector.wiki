@@ -60,7 +60,9 @@ Since Debug Logging was enabled, the Event Log captures detailed information abo
 ![image](https://github.com/user-attachments/assets/553d6a61-e543-47a7-b48f-09efcbcf82b1)
  
 The agent rewrites both:
+
 P1 (RCPT TO) envelope address
+
 P2 (TO, CC, and BCC) header addresses
 
 This ensures complete and consistent domain rewriting across all recipient fields.

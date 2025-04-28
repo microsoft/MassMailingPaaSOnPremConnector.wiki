@@ -19,7 +19,7 @@ Unlike earlier versions where mapping values and exceptions were hardcoded, this
 
 Header: X-MassMailingPaaSOnPremConnector-RecipientRewriteMap
 
-Header Format
+**Header Format**
 For the Cleveland Clinic example, the header value would be:
 
 gmail-com.invalid=gmail.com;hotmail-com.invalid=hotmail.com;
@@ -28,7 +28,7 @@ gmail-com.invalid=gmail.com;hotmail-com.invalid=hotmail.com;
 - Each source-target pair must be separated by a ;.
 - A trailing ; is optional.
 
-Lab Testing Example
+**Lab Testing Example**
 
 In a lab environment, the following header value was tested:
 
@@ -39,11 +39,13 @@ A message sent to kavejo@gmail.com was successfully translated and delivered to 
 Similarly, a message sent to totoni@invalid was translated and delivered to totoni@microsoft.com. 
 
 **Example Transport Rule**
+
 Below is an example of a Transport Rule configured to apply recipient domain rewriting for a specific sender.
 
 ![image](https://github.com/user-attachments/assets/1c4c2455-61b2-4696-aff3-1d33f04a01b3)
 
 **Testing and Validation**
+
 After enabling the Transport Agent, it is ready to process messages.
  
 ![image](https://github.com/user-attachments/assets/6e72e7d3-88f7-47cb-aed5-b37c2e81ac2a)

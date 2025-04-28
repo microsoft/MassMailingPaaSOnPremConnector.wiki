@@ -8,8 +8,8 @@ During transport, at the outermost hop via Mimecast, domain translation is perfo
 
 For example:
 
-kristy@gmail-com.invalid is translated to kristy@gmail.com
-tommaso@hotmail-com.invalid is translated to tommaso@hotmail.com
+- kristy@gmail-com.invalid is translated to kristy@gmail.com
+- tommaso@hotmail-com.invalid is translated to tommaso@hotmail.com
 
 While Exchange Edge Transport servers support address rewriting ([Address rewriting on Edge Transport servers | Microsoft Learn](https://learn.microsoft.com/en-us/exchange/architecture/edge-transport-servers/address-rewriting?view=exchserver-2019)), this functionality does not modify the RCPT TO and TO fields for outbound messages.
 This limitation led to the development of custom solutions to fill this gap.
